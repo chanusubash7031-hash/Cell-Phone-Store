@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cellular Town | Mobile Phone Store in Panadura</title>
+    <meta name="description" content="Your trusted mobile phone store in Panadura. Smartphones, accessories, repairs, and friendly service at Cellular Town.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== STICKY HEADER ==================== -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <span class="logo-icon">📱</span>
+                <span class="logo-text">Cellular<span class="logo-accent">Town</span></span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#products" class="nav-link">Products</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Call Now Button (Desktop) -->
+            <a href="tel:0779000321" class="btn btn-primary btn-call-desktop" aria-label="Call Cellular Town">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                Call Now
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="navMobile" aria-label="Mobile navigation">
+            <ul class="nav-mobile-list">
+                <li><a href="#home" class="nav-mobile-link">Home</a></li>
+                <li><a href="#products" class="nav-mobile-link">Products</a></li>
+                <li><a href="#services" class="nav-mobile-link">Services</a></li>
+                <li><a href="#about" class="nav-mobile-link">About</a></li>
+                <li><a href="#contact" class="nav-mobile-link">Contact</a></li>
+                <li class="nav-mobile-cta">
+                    <a href="tel:0779000321" class="btn btn-primary btn-full">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Call 0779000321
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+        <!-- Abstract tech background -->
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+        </div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge reveal-up">
+                    <span class="badge-dot"></span>
+                    Trusted in Panadura Since Day One
+                </div>
+                
+                <h1 class="hero-title reveal-up">
+                    Your Trusted Mobile Phone Store in <span class="text-accent">Panadura</span>
+                </h1>
+                
+                <p class="hero-text reveal-up">
+                    Discover the latest smartphones, premium accessories, and reliable repair services — all with the friendly, personal touch you deserve. Right here on Galle Road.
+                </p>
+                
+                <div class="hero-buttons reveal-up">
+                    <a href="tel:0779000321" class="btn btn-primary btn-large">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Call Now
+                    </a>
+                    <a href="https://maps.app.goo.gl/oSH1byxfLUo1ZTdb7" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-large">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Get Directions
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Hero Visual -->
+            <div class="hero-visual reveal-up">
+                <div class="phone-mockup">
+                    <div class="phone-frame">
+                        <div class="phone-screen">
+                            <div class="phone-notch"></div>
+                            <div class="phone-content">
+                                <div class="phone-app-icon"></div>
+                                <div class="phone-app-icon"></div>
+                                <div class="phone-app-icon"></div>
+                                <div class="phone-app-icon"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="phone-shadow"></div>
+                    <div class="orbit orbit-1"></div>
+                    <div class="orbit orbit-2"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURED PRODUCTS ==================== -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">What We Offer</span>
+                <h2 class="section-title">Featured Products</h2>
+                <p class="section-desc">Quality devices and accessories for every need. Visit us to see our full collection.</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product Card: Smartphones -->
+                <article class="product-card reveal-up">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400&h=400&fit=crop" alt="Smartphones" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Smartphones</h3>
+                        <p class="product-desc">Latest models from top brands at competitive prices.</p>
+                        <a href="https://wa.me/94779000321?text=Hi%20Cellular%20Town,%20I%20am%20interested%20in%20your%20Smartphones." target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">
+                            Ask About This
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Product Card: Smartwatches -->
+                <article class="product-card reveal-up">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop" alt="Smartwatches" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Smartwatches</h3>
+                        <p class="product-desc">Track your fitness and stay connected on the go.</p>
+                        <a href="https://wa.me/94779000321?text=Hi%20Cellular%20Town,%20I%20am%20interested%20in%20your%20Smartwatches." target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">
+                            Ask About This
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Product Card: Earbuds -->
+                <article class="product-card reveal-up">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1590658268037-6bf1e3d6e7b5?w=400&h=400&fit=crop" alt="Earbuds" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Earbuds</h3>
+                        <p class="product-desc">Wireless audio with crystal-clear sound quality.</p>
+                        <a href="https://wa.me/94779000321?text=Hi%20Cellular%20Town,%20I%20am%20interested%20in%20your%20Earbuds." target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">
+                            Ask About This
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Product Card: Chargers -->
+                <article class="product-card reveal-up">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=400&h=400&fit=crop" alt="Chargers" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Chargers</h3>
+                        <p class="product-desc">Fast chargers, cables, and power banks in stock.</p>
+                        <a href="https://wa.me/94779000321?text=Hi%20Cellular%20Town,%20I%20am%20interested%20in%20your%20Chargers." target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">
+                            Ask About This
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Product Card: Phone Cases -->
+                <article class="product-card reveal-up">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1603313011101-320f26a4f6f6?w=400&h=400&fit=crop" alt="Phone Cases" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Phone Cases</h3>
+                        <p class="product-desc">Stylish protection for every device and personality.</p>
+                        <a href="https://wa.me/94779000321?text=Hi%20Cellular%20Town,%20I%20am%20interested%20in%20your%20Phone%20Cases." target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">
+                            Ask About This
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Product Card: Screen Protectors -->
+                <article class="product-card reveal-up">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=400&h=400&fit=crop" alt="Screen Protectors" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Screen Protectors</h3>
+                        <p class="product-desc">Tempered glass and film guards to keep screens pristine.</p>
+                        <a href="https://wa.me/94779000321?text=Hi%20Cellular%20Town,%20I%20am%20interested%20in%20your%20Screen%20Protectors." target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">
+                            Ask About This
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section class="why-us" id="about">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Our Promise</span>
+                <h2 class="section-title">Why Choose Cellular Town?</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card reveal-up">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                    </div>
+                    <h3 class="feature-title">Quality Devices</h3>
+                    <p class="feature-desc">We stock only genuine, reliable smartphones and accessories from trusted brands.</p>
+                </div>
+
+                <div class="feature-card reveal-up">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    </div>
+                    <h3 class="feature-title">Convenient Location</h3>
+                    <p class="feature-desc">Right on Galle Road near the flyover — easy to find and easy to park.</p>
+                </div>
+
+                <div class="feature-card reveal-up">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    </div>
+                    <h3 class="feature-title">Friendly Service</h3>
+                    <p class="feature-desc">Our team listens, advises, and helps you find exactly what you need — no pressure.</p>
+                </div>
+
+                <div class="feature-card reveal-up">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                    </div>
+                    <h3 class="feature-title">Reliable Repairs</h3>
+                    <p class="feature-desc">From screen fixes to software support, we keep your device running smoothly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="services-wrapper">
+                <div class="services-content reveal-up">
+                    <span class="section-label">What We Do</span>
+                    <h2 class="section-title">Our Services</h2>
+                    <p class="services-intro">More than just a store — we are your full-service mobile partner in Panadura.</p>
+                    
+                    <ul class="services-list">
+                        <li class="service-item">
+                            <div class="service-bullet"></div>
+                            <div>
+                                <h4>Mobile Phone Sales</h4>
+                                <p>New and quality-checked devices with warranty options.</p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-bullet"></div>
+                            <div>
+                                <h4>Phone Accessories</h4>
+                                <p>Cases, covers, chargers, earphones, and more at fair prices.</p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-bullet"></div>
+                            <div>
+                                <h4>Device Setup & Support</h4>
+                                <p>We help configure, transfer data, and troubleshoot your new phone.</p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-bullet"></div>
+                            <div>
+                                <h4>Basic Repairs</h4>
+                                <p>Screen replacements, battery swaps, and diagnostic services.</p>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <a href="tel:0779000321" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Book a Service
+                    </a>
+                </div>
+                
+                <div class="services-visual reveal-up">
+                    <div class="service-image-stack">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&h=600&fit=crop" alt="Mobile phone service" loading="lazy">
+                        <div class="service-image-card">
+                            <span class="service-stat">1000+</span>
+                            <span class="service-stat-label">Happy Customers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LOCATION & CONTACT ==================== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Find Us</span>
+                <h2 class="section-title">Visit Cellular Town</h2>
+                <p class="section-desc">We are right on Galle Road, easy to spot near the flyover.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info reveal-up">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Near the Flyover, Galle Road, Panadura, Sri Lanka</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:0779000321" class="contact-link">077 900 0321</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        </div>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Mon – Sat: 9:00 AM – 8:00 PM<br>Sunday: 10:00 AM – 6:00 PM</p>
+                        </div>
+                    </div>
+
+                    <a href="https://maps.app.goo.gl/oSH1byxfLUo1ZTdb7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        View on Google Maps
+                    </a>
+                </div>
+
+                <!-- Map Placeholder / Embed -->
+                <div class="contact-map reveal-up">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15846.292684747267!2d79.9025!3d6.7132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNDInNDcuNSJOIDc5wrA1NCcxNS4wIkU!5e0!3m2!1sen!2slk!4v1690000000000!5m2!1sen!2slk" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Cellular Town location on Google Maps"
+                        aria-label="Google Maps showing Cellular Town location">
+                    </iframe>
+                    <!-- Fallback for no-JS or embed failure -->
+                    <noscript>
+                        <a href="https://maps.app.goo.gl/oSH1byxfLUo1ZTdb7" class="map-fallback" target="_blank" rel="noopener noreferrer">
+                            <span>View Map</span>
+                        </a>
+                    </noscript>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-icon">📱</span>
+                        <span class="logo-text">Cellular<span class="logo-accent">Town</span></span>
+                    </a>
+                    <p class="footer-tagline">Your trusted mobile partner in Panadura. Quality devices, great prices, friendly service.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>Near the Flyover, Galle Road<br>Panadura, Sri Lanka</p>
+                    <a href="tel:0779000321" class="footer-phone">077 900 0321</a>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <!-- Replace # with actual social URLs when available -->
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="WhatsApp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p> Cellular Town. All rights reserved.</p>
+                <p class="footer-credit">Designed with care for Panadura.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
